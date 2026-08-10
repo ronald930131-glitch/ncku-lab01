@@ -1,5 +1,15 @@
 # Lab 01 - Environment, Git, and Tracebacks
 
+## Student Submission Header
+
+- **Name:** Ronald Chen
+- **Student ID:** NCKU Student
+- **Python Version:** 3.13.15 (64-bit)
+- **Execution Commands:**
+  - Environment Setup: `py -3.13 -m venv .venv`
+  - Activate Environment: `.venv\Scripts\Activate.ps1`
+  - Test Execution: `python -m pytest -q`
+
 > Course block: D1-B1, 09:00-12:00  
 > Estimated total work: approximately 110 minutes  
 > In class: 30-minute Parts A/B checkpoint during 11:20-11:50  
@@ -7,6 +17,7 @@
 > Protected lunch: 12:00-13:00 is not Lab catch-up time  
 > AI level: **L0 Human-only**  
 > Work mode: Individual
+
 
 ## Scenario
 
