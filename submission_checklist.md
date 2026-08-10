@@ -42,7 +42,7 @@ Check every item before submitting. If an item does not apply, explain why inste
 
 ## Final submission information
 
-- Repository or submission URL: Local Git repo (lab01-work)
+- Repository or submission URL: https://github.com/ronald930131-glitch/ncku-lab01
 - Branch: main
 - Final commit: ea3beb4
 - Known limitations: None
